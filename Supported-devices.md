@@ -1,5 +1,3 @@
-# Supported devices
-
 This integration supports the following manufacturers and devices:
 
 | Manufacturer                           | Supported | Tested devices |
