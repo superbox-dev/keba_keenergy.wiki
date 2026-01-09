@@ -43,7 +43,7 @@ All visualisations required the [Lovelace Mini Graph Card](https://github.com/ka
 
 A awesome chart for your outdoor temperature. Charts line color is based on outdoor temperature value.
 
-![Outdoor temperature chart](https://github.com/user-attachments/assets/32d8516f-c63f-4dc5-a2ff-4437a58c9777)
+[images/chart-outdoor-temperature.png]
 
 ```yaml
 - type: custom:mini-graph-card
